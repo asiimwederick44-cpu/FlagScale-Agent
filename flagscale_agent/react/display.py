@@ -45,7 +45,7 @@ def _write(text):
 # completion appear on screen with authority ("[TASK_COMPLETE]" then a 🚫 block),
 # looking as if the gate fired after the fact. The kernel prints the authoritative
 # marker itself, only once completion is actually accepted.
-COMPLETION_SENTINELS = ("[TASK_COMPLETE]", "[NEED_USER_INPUT]")
+COMPLETION_SENTINELS = ("[TASK_COMPLETE]", "[NEED_USER_INPUT]", "[SESSION_HANDOFF]")
 
 
 class SentinelStripper:
